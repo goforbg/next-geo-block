@@ -1,0 +1,8 @@
+src
+test
+tsconfig.json
+.gitignore
+node_modules
+*.log
+coverage
+.DS_Store
